@@ -1,70 +1,70 @@
 {
   "source": "ComparaPix",
-  "fetchedAt": "2026-12-19T06:54:45.696202+00:00",
+  "fetchedAt": "2026-12-19T13:05:05.693107+00:00",
   "providers": [
     {
       "id": "fiwind",
       "quotes": [
         {
           "symbol": "BRLUSDT",
-          "buy": 0.17929
+          "buy": 0.17909
         },
         {
           "symbol": "BRLARS",
-          "buy": 314.65395
+          "buy": 314.30295
         }
       ],
       "url": "https://www.fiwind.io/?utm_source=comparapix&utm_medium=comparapix&utm_campaign=comparapix&ref=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:00.972Z"
+      "updatedAt": "2026-12-19T12:50:01.016Z"
     },
     {
       "id": "belo",
       "quotes": [
         {
           "symbol": "BRLUSDT",
-          "buy": 0.18017543859649124
+          "buy": 0.1804920913884007
         },
         {
           "symbol": "BRLARS",
-          "buy": 316.74842105263156
+          "buy": 317.48558875219686
         }
       ],
       "url": "https://simple.belo.app/app/referral?referralCode=FERMINR1&useMarket=true",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.125Z"
+      "updatedAt": "2026-12-19T12:50:00.994Z"
     },
     {
       "id": "cocos",
       "quotes": [
         {
           "symbol": "BRLARS",
-          "buy": 307.2253880181398
+          "buy": 306.881058992814
         },
         {
           "symbol": "BRLUSD",
-          "buy": 0.186581978
+          "buy": 0.1863728625
         }
       ],
       "url": "https://cocos-capital.onelink.me/8LJp/eubb0xb8",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.823Z"
+      "updatedAt": "2026-12-19T12:50:01.191Z"
     },
     {
       "id": "real-cocos",
       "quotes": [
         {
           "symbol": "BRLARS",
-          "buy": 293.38
+          "buy": 293.26
         }
       ],
       "url": "https://cocos-capital.onelink.me/8LJp/eubb0xb8",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:02.446Z"
+      "updatedAt": "2026-12-19T12:50:01.790Z"
     },
     {
       "id": "satoshitango",
@@ -75,13 +75,13 @@
         },
         {
           "symbol": "BRLARS",
-          "buy": 312.91
+          "buy": 313.48
         }
       ],
       "url": "https://www.satoshitango.com/?utm_source=comparapix&utm_medium=comparapix&utm_campaign=comparapix&ref=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:03.464Z"
+      "updatedAt": "2026-12-19T12:50:01.406Z"
     },
     {
       "id": "prex",
@@ -98,24 +98,24 @@
       "url": "https://www.prexcard.com.ar/?utm_source=comparapix&utm_medium=comparapix&utm_campaign=comparapix&ref=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.275Z"
+      "updatedAt": "2026-12-19T12:50:01.056Z"
     },
     {
       "id": "lemon",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.180555
+          "buy": 0.180441
         },
         {
           "symbol": "BRLARS",
-          "buy": 318.47
+          "buy": 318.31
         }
       ],
       "url": "https://lemon.me/?utm_source=comparapix&utm_medium=comparapix&utm_campaign=comparapix&ref=comparapix",
       "hasFees": true,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:00.940Z"
+      "updatedAt": "2026-12-19T12:50:00.944Z"
     },
     {
       "id": "astropay",
@@ -132,24 +132,24 @@
       "url": "https://www.astropay.com/?utm_source=comparapix&utm_medium=comparapix&utm_campaign=comparapix&ref=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.272Z"
+      "updatedAt": "2026-12-19T12:50:01.416Z"
     },
     {
       "id": "decrypto",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.17943104006952967
+          "buy": 0.1792303301536851
         },
         {
           "symbol": "BRLARS",
-          "buy": 321.74856381
+          "buy": 321.38865882
         }
       ],
       "url": "https://decrypto.la/?utm_source=comparapix&utm_medium=comparapix&utm_campaign=comparapix&ref=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:41:24.750Z"
+      "updatedAt": "2026-12-19T12:40:01.293Z"
     },
     {
       "id": "wallbit",
@@ -162,7 +162,7 @@
       "url": "https://wallbit.sng.link/Dp3f9/zjlf?pcn=ComparaPIX&_smtype=3",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.308Z"
+      "updatedAt": "2026-12-19T12:50:03.448Z"
     },
     {
       "id": "exactly",
@@ -175,7 +175,7 @@
       "url": "https://web.exactly.app/?utm_source=comparapix&utm_medium=comparapix&utm_campaign=comparapix&ref=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:02.370Z"
+      "updatedAt": "2026-12-19T12:50:04.796Z"
     },
     {
       "id": "arq",
@@ -186,13 +186,13 @@
         },
         {
           "symbol": "BRLARS",
-          "buy": 308.80859841376457
+          "buy": 308.4286774454545
         }
       ],
       "url": "https://www.arqfinance.com/es-AR/pix-travel?pid=comparapix&c=pix-travel",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:03.324Z"
+      "updatedAt": "2026-12-19T12:50:03.268Z"
     },
     {
       "id": "brubank",
@@ -205,7 +205,7 @@
       "url": "https://brubank.com?utm_source=comparapix&utm_medium=comparapix&utm_campaign=comparapix&ref=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.622Z"
+      "updatedAt": "2026-12-19T12:50:01.438Z"
     },
     {
       "id": "mercado-pago",
@@ -218,24 +218,24 @@
       "url": "https://www.mercadopago.com.ar/landing/argentinos-en-brasil?ref=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.730Z"
+      "updatedAt": "2026-12-19T12:50:01.289Z"
     },
     {
       "id": "p2pme",
       "quotes": [
         {
           "symbol": "BRLUSDT",
-          "buy": 0.17452006980802792
+          "buy": 0.17421602787456444
         },
         {
           "symbol": "BRLARS",
-          "buy": 310.4171029668412
+          "buy": 310.219512195122
         }
       ],
       "url": "https://app.p2p.me/campaign?id=33&manager=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.074Z"
+      "updatedAt": "2026-12-19T12:50:01.227Z"
     },
     {
       "id": "vesseo",
@@ -246,13 +246,13 @@
         },
         {
           "symbol": "BRLARS",
-          "buy": 312.4195555555555
+          "buy": 312.3911111111111
         }
       ],
       "url": "https://vesseoapp.com/es/?ref=comparapix",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:00.979Z"
+      "updatedAt": "2026-12-19T12:50:00.993Z"
     },
     {
       "id": "yodl-pay",
@@ -265,20 +265,20 @@
       "url": "https://yodl.me/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:04.766Z"
+      "updatedAt": "2026-12-19T12:50:04.676Z"
     },
     {
       "id": "wayni",
       "quotes": [
         {
           "symbol": "BRLARS",
-          "buy": 313.77
+          "buy": 313.42
         }
       ],
       "url": "https://pix.waynimovil.ar/?ref=comparapix&utm_medium=comparapix&utm_source=landingpix&utm_campaign=traficocomparapix&utm_term=trafico&utm_content=trafico",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:02.212Z"
+      "updatedAt": "2026-12-19T12:50:01.669Z"
     },
     {
       "id": "global66",
@@ -295,37 +295,37 @@
       "url": "https://share.global66.com/FERROD989",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.580Z"
+      "updatedAt": "2026-12-19T12:50:01.387Z"
     },
     {
       "id": "caipi",
       "quotes": [
         {
           "symbol": "BRLARS",
-          "buy": 316.12
+          "buy": 315.76
         }
       ],
       "url": "https://caipi.app/?utm_source=comparapix&utm_medium=referral&utm_campaign=cotizaciones",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.477Z"
+      "updatedAt": "2026-12-19T12:50:01.319Z"
     },
     {
       "id": "ripio",
       "quotes": [
         {
           "symbol": "BRLARS",
-          "buy": 311.8385355
+          "buy": 311.662158
         },
         {
           "symbol": "BRLUSDT",
-          "buy": 0.177684
+          "buy": 0.1775835
         }
       ],
       "url": "https://join.ripio.com/ref/fermin_r_0",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:02.508Z"
+      "updatedAt": "2026-12-19T12:50:02.413Z"
     },
     {
       "id": "binance",
@@ -338,7 +338,7 @@
       "url": "https://accounts.binance.com/register?ref=Q22RYDAM",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:05.615Z"
+      "updatedAt": "2026-12-19T12:50:14.522Z"
     },
     {
       "id": "peanut",
@@ -351,167 +351,167 @@
       "url": "https://peanut.me/invite?code=ferminrp&utm_source=app&utm_medium=referral&utm_campaign=referral&utm_content=invite_modal",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:01.273Z"
+      "updatedAt": "2026-12-19T12:50:00.857Z"
     },
     {
       "id": "personal-pay",
       "quotes": [
         {
           "symbol": "BRLARS",
-          "buy": 314.18398187
+          "buy": 314.00627379
         }
       ],
       "url": "https://www.personalpay.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:05.086Z"
+      "updatedAt": "2026-12-19T12:50:13.401Z"
     },
     {
       "id": "banco-credicoop",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         },
         {
           "symbol": "BRLARS",
-          "buy": 303.94
+          "buy": 304.1689
         }
       ],
       "url": "https://www.bancocredicoop.coop/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:06.168Z"
+      "updatedAt": "2026-12-19T12:50:13.964Z"
     },
     {
       "id": "banco-supervielle",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.supervielle.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:05.872Z"
+      "updatedAt": "2026-12-19T12:50:12.356Z"
     },
     {
       "id": "banco-galicia",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.galicia.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:13.645Z"
+      "updatedAt": "2026-12-19T12:50:12.820Z"
     },
     {
       "id": "banco-macro",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.macro.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:14.225Z"
+      "updatedAt": "2026-12-19T12:50:14.071Z"
     },
     {
       "id": "banco-ciudad",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.bancociudad.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:04.220Z"
+      "updatedAt": "2026-12-19T12:50:03.273Z"
     },
     {
       "id": "banco-patagonia",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.bancopatagonia.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:08.148Z"
+      "updatedAt": "2026-12-19T12:50:14.195Z"
     },
     {
       "id": "banco-icbc",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.icbc.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:03.732Z"
+      "updatedAt": "2026-12-19T12:50:12.938Z"
     },
     {
       "id": "banco-nacion",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.bna.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:04.119Z"
+      "updatedAt": "2026-12-19T12:50:12.465Z"
     },
     {
       "id": "banco-santander",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.santander.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:03.974Z"
+      "updatedAt": "2026-12-19T12:50:03.037Z"
     },
     {
       "id": "buepp",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.buepp.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:13.534Z"
+      "updatedAt": "2026-12-19T12:50:03.505Z"
     },
     {
       "id": "banco-hipotecario",
       "quotes": [
         {
           "symbol": "BRLUSD",
-          "buy": 0.182
+          "buy": 0.1821
         }
       ],
       "url": "https://www.hipotecario.com.ar/",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-19T06:40:03.855Z"
+      "updatedAt": "2026-12-19T12:50:12.151Z"
     }
   ]
 }
