@@ -1,6 +1,6 @@
 {
   "source": "ComparaPix",
-  "fetchedAt": "2026-12-30T22:55:30.076892+00:00",
+  "fetchedAt": "2026-12-31T03:36:02.838474+00:00",
   "providers": [
     {
       "id": "comparapix_oficial",
@@ -21,7 +21,7 @@
       "url": "https://comparapix.ar",
       "hasFees": false,
       "stale": false,
-      "updatedAt": "2026-12-30T22:55:30.073Z"
+      "updatedAt": "2026-12-31T03:36:02.829Z"
     }
   ]
 }
