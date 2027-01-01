@@ -1,683 +1,691 @@
 {
-  "fetchedAt": "2026-12-31T00:36:02.912474-03:00",
+  "fetchedAt": "2027-01-01T04:11:36.784019-03:00",
   "data": [
     {
       "id": "rj05",
-      "year": 2026,
+      "year": 2027,
       "harbor_name": "PORTO DO FORNO (ESTADO DO RIO DE JANEIRO)",
       "state": "rj",
-      "timezone": "UTC -03.0",
+      "timezone": "+03.0",
       "card": "1503",
       "data_collection_institution": "IEAPM",
       "mean_level": 0.63,
       "months": [
         {
-          "month_name": "Dezembro",
-          "month": 12,
+          "month_name": "Janeiro",
+          "month": 1,
           "days": [
             {
-              "weekday_name": "terça",
+              "weekday_name": "sexta",
               "day": 1,
               "hours": [
                 {
-                  "hour": "02:14:00",
-                  "level": 0.34
+                  "hour": "04:10:00",
+                  "level": 0.55
                 },
                 {
-                  "hour": "09:47:00",
-                  "level": 0.78
+                  "hour": "08:59:00",
+                  "level": 0.69
                 },
                 {
-                  "hour": "14:49:00",
-                  "level": 0.63
+                  "hour": "16:36:00",
+                  "level": 0.56
                 },
                 {
-                  "hour": "20:12:00",
-                  "level": 0.84
-                }
-              ]
-            },
-            {
-              "weekday_name": "quarta",
-              "day": 2,
-              "hours": [
-                {
-                  "hour": "03:46:00",
-                  "level": 0.37
-                },
-                {
-                  "hour": "10:55:00",
-                  "level": 0.79
-                },
-                {
-                  "hour": "16:06:00",
-                  "level": 0.57
-                },
-                {
-                  "hour": "21:53:00",
-                  "level": 0.87
-                }
-              ]
-            },
-            {
-              "weekday_name": "quinta",
-              "day": 3,
-              "hours": [
-                {
-                  "hour": "04:59:00",
-                  "level": 0.37
-                },
-                {
-                  "hour": "11:32:00",
-                  "level": 0.82
-                },
-                {
-                  "hour": "17:08:00",
-                  "level": 0.49
-                },
-                {
-                  "hour": "23:10:00",
-                  "level": 0.92
-                }
-              ]
-            },
-            {
-              "weekday_name": "sexta",
-              "day": 4,
-              "hours": [
-                {
-                  "hour": "05:53:00",
-                  "level": 0.36
-                },
-                {
-                  "hour": "11:59:00",
-                  "level": 0.86
-                },
-                {
-                  "hour": "18:02:00",
-                  "level": 0.39
+                  "hour": "22:38:00",
+                  "level": 0.75
                 }
               ]
             },
             {
               "weekday_name": "sábado",
-              "day": 5,
+              "day": 2,
               "hours": [
                 {
-                  "hour": "00:08:00",
-                  "level": 0.97
+                  "hour": "05:25:00",
+                  "level": 0.58
                 },
                 {
-                  "hour": "06:38:00",
-                  "level": 0.36
+                  "hour": "10:06:00",
+                  "level": 0.72
                 },
                 {
-                  "hour": "12:27:00",
-                  "level": 0.91
-                },
-                {
-                  "hour": "18:49:00",
-                  "level": 0.29
+                  "hour": "17:46:00",
+                  "level": 0.46
                 }
               ]
             },
             {
               "weekday_name": "domingo",
-              "day": 6,
+              "day": 3,
               "hours": [
                 {
-                  "hour": "00:59:00",
-                  "level": 1.01
+                  "hour": "00:47:00",
+                  "level": 0.8
                 },
                 {
-                  "hour": "07:19:00",
-                  "level": 0.37
+                  "hour": "06:27:00",
+                  "level": 0.58
                 },
                 {
-                  "hour": "12:55:00",
-                  "level": 0.96
+                  "hour": "11:29:00",
+                  "level": 0.78
                 },
                 {
-                  "hour": "19:32:00",
-                  "level": 0.2
+                  "hour": "18:38:00",
+                  "level": 0.36
                 }
               ]
             },
             {
               "weekday_name": "segunda",
-              "day": 7,
+              "day": 4,
               "hours": [
                 {
-                  "hour": "01:44:00",
-                  "level": 1.04
+                  "hour": "01:29:00",
+                  "level": 0.87
                 },
                 {
-                  "hour": "07:59:00",
-                  "level": 0.39
+                  "hour": "07:12:00",
+                  "level": 0.56
                 },
                 {
-                  "hour": "13:23:00",
-                  "level": 0.99
+                  "hour": "12:17:00",
+                  "level": 0.84
                 },
                 {
-                  "hour": "20:08:00",
-                  "level": 0.14
+                  "hour": "19:19:00",
+                  "level": 0.26
                 }
               ]
             },
             {
               "weekday_name": "terça",
-              "day": 8,
+              "day": 5,
               "hours": [
                 {
-                  "hour": "02:29:00",
-                  "level": 1.06
+                  "hour": "02:04:00",
+                  "level": 0.94
                 },
                 {
-                  "hour": "08:34:00",
-                  "level": 0.42
+                  "hour": "07:53:00",
+                  "level": 0.52
                 },
                 {
-                  "hour": "13:59:00",
-                  "level": 1.01
+                  "hour": "13:01:00",
+                  "level": 0.89
                 },
                 {
-                  "hour": "20:46:00",
-                  "level": 0.1
+                  "hour": "19:57:00",
+                  "level": 0.18
                 }
               ]
             },
             {
               "weekday_name": "quarta",
-              "day": 9,
+              "day": 6,
               "hours": [
                 {
-                  "hour": "03:14:00",
-                  "level": 1.06
-                },
-                {
-                  "hour": "09:08:00",
-                  "level": 0.44
-                },
-                {
-                  "hour": "14:34:00",
+                  "hour": "02:32:00",
                   "level": 1
                 },
                 {
-                  "hour": "21:19:00",
-                  "level": 0.11
+                  "hour": "08:25:00",
+                  "level": 0.48
+                },
+                {
+                  "hour": "13:44:00",
+                  "level": 0.94
+                },
+                {
+                  "hour": "20:32:00",
+                  "level": 0.12
                 }
               ]
             },
             {
               "weekday_name": "quinta",
-              "day": 10,
+              "day": 7,
               "hours": [
                 {
-                  "hour": "03:55:00",
+                  "hour": "03:06:00",
                   "level": 1.05
                 },
                 {
-                  "hour": "09:47:00",
-                  "level": 0.47
+                  "hour": "09:01:00",
+                  "level": 0.44
                 },
                 {
-                  "hour": "15:12:00",
-                  "level": 0.98
+                  "hour": "14:25:00",
+                  "level": 0.99
                 },
                 {
-                  "hour": "21:55:00",
+                  "hour": "21:06:00",
+                  "level": 0.09
+                }
+              ]
+            },
+            {
+              "weekday_name": "sexta",
+              "day": 8,
+              "hours": [
+                {
+                  "hour": "03:38:00",
+                  "level": 1.07
+                },
+                {
+                  "hour": "09:31:00",
+                  "level": 0.4
+                },
+                {
+                  "hour": "15:08:00",
+                  "level": 1.02
+                },
+                {
+                  "hour": "21:44:00",
+                  "level": 0.09
+                }
+              ]
+            },
+            {
+              "weekday_name": "sábado",
+              "day": 9,
+              "hours": [
+                {
+                  "hour": "04:10:00",
+                  "level": 1.08
+                },
+                {
+                  "hour": "10:04:00",
+                  "level": 0.38
+                },
+                {
+                  "hour": "15:49:00",
+                  "level": 1.04
+                },
+                {
+                  "hour": "22:17:00",
+                  "level": 0.11
+                }
+              ]
+            },
+            {
+              "weekday_name": "domingo",
+              "day": 10,
+              "hours": [
+                {
+                  "hour": "04:46:00",
+                  "level": 1.06
+                },
+                {
+                  "hour": "10:38:00",
+                  "level": 0.38
+                },
+                {
+                  "hour": "16:23:00",
+                  "level": 1.04
+                },
+                {
+                  "hour": "22:55:00",
                   "level": 0.15
                 }
               ]
             },
             {
-              "weekday_name": "sexta",
+              "weekday_name": "segunda",
               "day": 11,
               "hours": [
                 {
-                  "hour": "04:34:00",
+                  "hour": "05:16:00",
                   "level": 1.02
                 },
                 {
-                  "hour": "10:19:00",
-                  "level": 0.5
-                },
-                {
-                  "hour": "15:53:00",
-                  "level": 0.94
-                },
-                {
-                  "hour": "22:29:00",
-                  "level": 0.21
-                }
-              ]
-            },
-            {
-              "weekday_name": "sábado",
-              "day": 12,
-              "hours": [
-                {
-                  "hour": "05:10:00",
-                  "level": 0.98
-                },
-                {
-                  "hour": "11:01:00",
-                  "level": 0.53
-                },
-                {
-                  "hour": "16:34:00",
-                  "level": 0.9
-                },
-                {
-                  "hour": "23:08:00",
-                  "level": 0.28
-                }
-              ]
-            },
-            {
-              "weekday_name": "domingo",
-              "day": 13,
-              "hours": [
-                {
-                  "hour": "05:53:00",
-                  "level": 0.93
-                },
-                {
-                  "hour": "11:44:00",
-                  "level": 0.55
-                },
-                {
-                  "hour": "17:10:00",
-                  "level": 0.86
-                },
-                {
-                  "hour": "23:53:00",
-                  "level": 0.34
-                }
-              ]
-            },
-            {
-              "weekday_name": "segunda",
-              "day": 14,
-              "hours": [
-                {
-                  "hour": "06:36:00",
-                  "level": 0.88
-                },
-                {
-                  "hour": "12:32:00",
-                  "level": 0.58
-                },
-                {
-                  "hour": "17:55:00",
-                  "level": 0.83
-                }
-              ]
-            },
-            {
-              "weekday_name": "terça",
-              "day": 15,
-              "hours": [
-                {
-                  "hour": "00:49:00",
-                  "level": 0.38
-                },
-                {
-                  "hour": "07:38:00",
-                  "level": 0.83
-                },
-                {
-                  "hour": "13:27:00",
-                  "level": 0.61
-                },
-                {
-                  "hour": "18:46:00",
-                  "level": 0.8
-                }
-              ]
-            },
-            {
-              "weekday_name": "quarta",
-              "day": 16,
-              "hours": [
-                {
-                  "hour": "01:53:00",
-                  "level": 0.41
-                },
-                {
-                  "hour": "08:55:00",
-                  "level": 0.81
-                },
-                {
-                  "hour": "14:38:00",
-                  "level": 0.61
-                },
-                {
-                  "hour": "20:02:00",
-                  "level": 0.78
-                }
-              ]
-            },
-            {
-              "weekday_name": "quinta",
-              "day": 17,
-              "hours": [
-                {
-                  "hour": "03:08:00",
-                  "level": 0.42
-                },
-                {
-                  "hour": "10:23:00",
-                  "level": 0.82
-                },
-                {
-                  "hour": "15:59:00",
-                  "level": 0.58
-                },
-                {
-                  "hour": "21:42:00",
-                  "level": 0.8
-                }
-              ]
-            },
-            {
-              "weekday_name": "sexta",
-              "day": 18,
-              "hours": [
-                {
-                  "hour": "04:29:00",
-                  "level": 0.41
-                },
-                {
-                  "hour": "11:29:00",
-                  "level": 0.84
-                },
-                {
-                  "hour": "17:02:00",
-                  "level": 0.51
-                },
-                {
-                  "hour": "23:21:00",
-                  "level": 0.87
-                }
-              ]
-            },
-            {
-              "weekday_name": "sábado",
-              "day": 19,
-              "hours": [
-                {
-                  "hour": "05:34:00",
+                  "hour": "11:10:00",
                   "level": 0.39
                 },
                 {
-                  "hour": "12:04:00",
-                  "level": 0.87
+                  "hour": "16:59:00",
+                  "level": 1.03
                 },
                 {
-                  "hour": "17:53:00",
-                  "level": 0.4
-                }
-              ]
-            },
-            {
-              "weekday_name": "domingo",
-              "day": 20,
-              "hours": [
-                {
-                  "hour": "00:27:00",
-                  "level": 0.95
-                },
-                {
-                  "hour": "06:32:00",
-                  "level": 0.38
-                },
-                {
-                  "hour": "12:40:00",
-                  "level": 0.89
-                },
-                {
-                  "hour": "18:38:00",
-                  "level": 0.28
-                }
-              ]
-            },
-            {
-              "weekday_name": "segunda",
-              "day": 21,
-              "hours": [
-                {
-                  "hour": "01:23:00",
-                  "level": 1.05
-                },
-                {
-                  "hour": "07:25:00",
-                  "level": 0.38
-                },
-                {
-                  "hour": "13:08:00",
-                  "level": 0.9
-                },
-                {
-                  "hour": "19:23:00",
-                  "level": 0.17
+                  "hour": "23:34:00",
+                  "level": 0.19
                 }
               ]
             },
             {
               "weekday_name": "terça",
-              "day": 22,
+              "day": 12,
               "hours": [
                 {
-                  "hour": "02:17:00",
-                  "level": 1.12
+                  "hour": "05:51:00",
+                  "level": 0.98
                 },
                 {
-                  "hour": "08:10:00",
-                  "level": 0.4
+                  "hour": "11:49:00",
+                  "level": 0.42
                 },
                 {
-                  "hour": "13:44:00",
-                  "level": 0.91
-                },
-                {
-                  "hour": "20:06:00",
-                  "level": 0.07
+                  "hour": "17:34:00",
+                  "level": 1
                 }
               ]
             },
             {
               "weekday_name": "quarta",
-              "day": 23,
+              "day": 13,
               "hours": [
                 {
-                  "hour": "03:10:00",
-                  "level": 1.17
+                  "hour": "00:17:00",
+                  "level": 0.24
                 },
                 {
-                  "hour": "08:57:00",
-                  "level": 0.43
-                },
-                {
-                  "hour": "14:17:00",
+                  "hour": "06:27:00",
                   "level": 0.93
                 },
                 {
-                  "hour": "20:51:00",
-                  "level": 0.01
+                  "hour": "12:36:00",
+                  "level": 0.45
+                },
+                {
+                  "hour": "18:10:00",
+                  "level": 0.95
                 }
               ]
             },
             {
               "weekday_name": "quinta",
-              "day": 24,
+              "day": 14,
               "hours": [
                 {
-                  "hour": "03:55:00",
-                  "level": 1.17
+                  "hour": "01:04:00",
+                  "level": 0.3
                 },
                 {
-                  "hour": "09:34:00",
-                  "level": 0.47
+                  "hour": "07:12:00",
+                  "level": 0.87
                 },
                 {
-                  "hour": "14:57:00",
-                  "level": 0.94
+                  "hour": "13:31:00",
+                  "level": 0.48
                 },
                 {
-                  "hour": "21:32:00",
-                  "level": 0
+                  "hour": "19:04:00",
+                  "level": 0.9
                 }
               ]
             },
             {
               "weekday_name": "sexta",
-              "day": 25,
+              "day": 15,
               "hours": [
                 {
-                  "hour": "04:38:00",
-                  "level": 1.13
+                  "hour": "02:04:00",
+                  "level": 0.37
                 },
                 {
-                  "hour": "10:12:00",
-                  "level": 0.51
+                  "hour": "08:08:00",
+                  "level": 0.82
                 },
                 {
-                  "hour": "15:36:00",
-                  "level": 0.96
+                  "hour": "14:42:00",
+                  "level": 0.48
                 },
                 {
-                  "hour": "22:16:00",
-                  "level": 0.04
+                  "hour": "20:25:00",
+                  "level": 0.84
                 }
               ]
             },
             {
               "weekday_name": "sábado",
-              "day": 26,
+              "day": 16,
               "hours": [
                 {
-                  "hour": "05:14:00",
-                  "level": 1.05
+                  "hour": "03:27:00",
+                  "level": 0.44
                 },
                 {
-                  "hour": "10:53:00",
-                  "level": 0.55
+                  "hour": "09:21:00",
+                  "level": 0.79
                 },
                 {
-                  "hour": "16:10:00",
-                  "level": 0.96
+                  "hour": "16:02:00",
+                  "level": 0.43
                 },
                 {
-                  "hour": "23:04:00",
-                  "level": 0.11
+                  "hour": "22:40:00",
+                  "level": 0.85
                 }
               ]
             },
             {
               "weekday_name": "domingo",
-              "day": 27,
+              "day": 17,
               "hours": [
                 {
-                  "hour": "05:53:00",
-                  "level": 0.95
+                  "hour": "05:01:00",
+                  "level": 0.47
                 },
                 {
-                  "hour": "11:29:00",
-                  "level": 0.58
+                  "hour": "10:53:00",
+                  "level": 0.79
                 },
                 {
-                  "hour": "16:49:00",
-                  "level": 0.96
-                },
-                {
-                  "hour": "23:57:00",
-                  "level": 0.21
+                  "hour": "17:16:00",
+                  "level": 0.32
                 }
               ]
             },
             {
               "weekday_name": "segunda",
-              "day": 28,
+              "day": 18,
               "hours": [
                 {
-                  "hour": "06:25:00",
-                  "level": 0.84
+                  "hour": "00:38:00",
+                  "level": 0.96
                 },
                 {
-                  "hour": "12:02:00",
-                  "level": 0.6
+                  "hour": "06:19:00",
+                  "level": 0.45
                 },
                 {
-                  "hour": "17:21:00",
-                  "level": 0.94
+                  "hour": "12:12:00",
+                  "level": 0.82
+                },
+                {
+                  "hour": "18:21:00",
+                  "level": 0.19
                 }
               ]
             },
             {
               "weekday_name": "terça",
-              "day": 29,
+              "day": 19,
               "hours": [
                 {
-                  "hour": "00:49:00",
-                  "level": 0.31
+                  "hour": "01:38:00",
+                  "level": 1.09
                 },
                 {
-                  "hour": "06:57:00",
-                  "level": 0.76
+                  "hour": "07:25:00",
+                  "level": 0.41
                 },
                 {
-                  "hour": "12:40:00",
-                  "level": 0.62
+                  "hour": "13:04:00",
+                  "level": 0.87
                 },
                 {
-                  "hour": "17:59:00",
-                  "level": 0.9
+                  "hour": "19:17:00",
+                  "level": 0.06
                 }
               ]
             },
             {
               "weekday_name": "quarta",
-              "day": 30,
+              "day": 20,
               "hours": [
                 {
-                  "hour": "01:40:00",
-                  "level": 0.41
+                  "hour": "02:29:00",
+                  "level": 1.19
                 },
                 {
-                  "hour": "07:23:00",
-                  "level": 0.7
+                  "hour": "08:12:00",
+                  "level": 0.37
                 },
                 {
-                  "hour": "13:21:00",
-                  "level": 0.62
+                  "hour": "13:51:00",
+                  "level": 0.94
                 },
                 {
-                  "hour": "18:46:00",
-                  "level": 0.84
+                  "hour": "20:06:00",
+                  "level": -0.05
                 }
               ]
             },
             {
               "weekday_name": "quinta",
-              "day": 31,
+              "day": 21,
               "hours": [
                 {
-                  "hour": "02:44:00",
+                  "hour": "03:14:00",
+                  "level": 1.25
+                },
+                {
+                  "hour": "08:57:00",
+                  "level": 0.33
+                },
+                {
+                  "hour": "14:34:00",
+                  "level": 1.01
+                },
+                {
+                  "hour": "20:57:00",
+                  "level": -0.12
+                }
+              ]
+            },
+            {
+              "weekday_name": "sexta",
+              "day": 22,
+              "hours": [
+                {
+                  "hour": "03:53:00",
+                  "level": 1.26
+                },
+                {
+                  "hour": "09:34:00",
+                  "level": 0.32
+                },
+                {
+                  "hour": "15:16:00",
+                  "level": 1.08
+                },
+                {
+                  "hour": "21:42:00",
+                  "level": -0.14
+                }
+              ]
+            },
+            {
+              "weekday_name": "sábado",
+              "day": 23,
+              "hours": [
+                {
+                  "hour": "04:31:00",
+                  "level": 1.22
+                },
+                {
+                  "hour": "10:10:00",
+                  "level": 0.31
+                },
+                {
+                  "hour": "15:59:00",
+                  "level": 1.12
+                },
+                {
+                  "hour": "22:25:00",
+                  "level": -0.1
+                }
+              ]
+            },
+            {
+              "weekday_name": "domingo",
+              "day": 24,
+              "hours": [
+                {
+                  "hour": "05:04:00",
+                  "level": 1.13
+                },
+                {
+                  "hour": "10:51:00",
+                  "level": 0.33
+                },
+                {
+                  "hour": "16:36:00",
+                  "level": 1.13
+                },
+                {
+                  "hour": "23:12:00",
+                  "level": -0.03
+                }
+              ]
+            },
+            {
+              "weekday_name": "segunda",
+              "day": 25,
+              "hours": [
+                {
+                  "hour": "05:40:00",
+                  "level": 1.03
+                },
+                {
+                  "hour": "11:27:00",
+                  "level": 0.37
+                },
+                {
+                  "hour": "17:08:00",
+                  "level": 1.1
+                }
+              ]
+            },
+            {
+              "weekday_name": "terça",
+              "day": 26,
+              "hours": [
+                {
+                  "hour": "00:01:00",
+                  "level": 0.09
+                },
+                {
+                  "hour": "06:08:00",
+                  "level": 0.92
+                },
+                {
+                  "hour": "12:06:00",
+                  "level": 0.41
+                },
+                {
+                  "hour": "17:46:00",
+                  "level": 1.03
+                }
+              ]
+            },
+            {
+              "weekday_name": "quarta",
+              "day": 27,
+              "hours": [
+                {
+                  "hour": "00:46:00",
+                  "level": 0.22
+                },
+                {
+                  "hour": "06:32:00",
+                  "level": 0.83
+                },
+                {
+                  "hour": "12:51:00",
+                  "level": 0.45
+                },
+                {
+                  "hour": "18:14:00",
+                  "level": 0.94
+                }
+              ]
+            },
+            {
+              "weekday_name": "quinta",
+              "day": 28,
+              "hours": [
+                {
+                  "hour": "01:29:00",
+                  "level": 0.37
+                },
+                {
+                  "hour": "06:51:00",
+                  "level": 0.76
+                },
+                {
+                  "hour": "13:40:00",
                   "level": 0.49
                 },
                 {
-                  "hour": "08:01:00",
-                  "level": 0.68
+                  "hour": "18:51:00",
+                  "level": 0.82
+                }
+              ]
+            },
+            {
+              "weekday_name": "sexta",
+              "day": 29,
+              "hours": [
+                {
+                  "hour": "02:25:00",
+                  "level": 0.51
                 },
                 {
-                  "hour": "14:49:00",
+                  "hour": "07:04:00",
+                  "level": 0.71
+                },
+                {
+                  "hour": "14:55:00",
+                  "level": 0.52
+                },
+                {
+                  "hour": "19:49:00",
+                  "level": 0.71
+                },
+                {
+                  "hour": "23:57:00",
+                  "level": 0.69
+                }
+              ]
+            },
+            {
+              "weekday_name": "sábado",
+              "day": 30,
+              "hours": [
+                {
+                  "hour": "04:02:00",
                   "level": 0.61
                 },
                 {
-                  "hour": "19:59:00",
-                  "level": 0.78
+                  "hour": "07:25:00",
+                  "level": 0.68
+                },
+                {
+                  "hour": "16:40:00",
+                  "level": 0.49
+                }
+              ]
+            },
+            {
+              "weekday_name": "domingo",
+              "day": 31,
+              "hours": [
+                {
+                  "hour": "01:31:00",
+                  "level": 0.77
+                },
+                {
+                  "hour": "06:08:00",
+                  "level": 0.63
+                },
+                {
+                  "hour": "08:25:00",
+                  "level": 0.65
+                },
+                {
+                  "hour": "10:25:00",
+                  "level": 0.64
+                },
+                {
+                  "hour": "12:10:00",
+                  "level": 0.65
+                },
+                {
+                  "hour": "18:02:00",
+                  "level": 0.42
                 }
               ]
             }
